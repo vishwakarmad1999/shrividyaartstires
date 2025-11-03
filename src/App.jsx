@@ -15,7 +15,7 @@ function App() {
   }
 
   return (
-    <div className="table-responsive">
+    <>
       <div className="input-group mb-3">
         <span className="input-group-text">
           <SearchIcon />
@@ -32,22 +32,23 @@ function App() {
         </div>
       </div>
 
-      <table className="table table-striped">
-        <thead className="table-dark">
-          <tr>
-            <th scope="col">Full Size</th>
-            <th scope="col">Name</th>
-            <th scope="col">Price</th>
-            <th scope="col">Size</th>
-          </tr>
-        </thead>
-        <tbody>
-          {tires.map((tire) => (
-            <Tire details={tire} key={tire} />
-          ))}
-        </tbody>
-      </table>
-    </div>
+      <div className="table-responsive">
+        <table className="table table-striped">
+          <thead className="table-dark">
+            <tr>
+              <th scope="col">Size</th>
+              <th scope="col">Name</th>
+              <th scope="col">Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            {tires.map((tire) => (
+              <Tire details={tire} key={tire} />
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
   );
 }
 
